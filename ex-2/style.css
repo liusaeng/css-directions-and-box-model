@@ -1,1 +1,37 @@
 /* Start coding here */
+html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+
+.outer {
+    background-color: lightgrey;
+    padding: 16px;
+    height: 100%;
+    box-sizing: border-box;
+}
+.middle {
+    background-color: black;
+    padding: 16px;
+    height: 100%;
+    box-sizing: border-box;
+}
+.inner {
+    background-color: crimson;
+    padding: 24px;
+    height: 100%;
+    box-sizing: border-box;
+}
+.content {
+    background-color: khaki;
+    padding: 30px;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+p {
+    font-size: 72px;
+    text-align: center;
+    margin: 0;
+}
