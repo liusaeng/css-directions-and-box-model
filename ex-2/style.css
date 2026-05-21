@@ -1,1 +1,37 @@
-/* Start coding here */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.frame-lightgrey {
+  background-color: lightgrey;
+  padding: 16px;
+  height: 100vh;
+}
+
+.frame-black {
+  background-color: black;
+  padding: 16px;
+  height: 100%;
+}
+
+.frame-crimson {
+  background-color: crimson;
+  padding: 24px;
+  height: 100%;
+}
+
+.frame-khaki {
+  background-color: khaki;
+  height: 100%;
+  padding-top: 30px;
+  text-align: center;
+}
+
+.frame-khaki h1 {
+  font-family: serif;
+  font-size: 72px;
+  font-weight: normal;
+  color: black;
+}
